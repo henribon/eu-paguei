@@ -13,6 +13,27 @@ com foco especial em **tipos**: como o JS decide o que é número, texto, objeto
 3. **Tudo se prova executando.** Antes de afirmar "isso vira string", rode no laboratório e veja.
 4. **Um commit por conserto**, com mensagem explicando o *porquê*.
 
+## Curso + projeto juntos
+
+Acompanhe o curso "The Complete JavaScript Course" (Udemy): assista à seção e, logo depois,
+faça a fase do plano que usa o mesmo assunto. Comece pelas seções 02 e 03 antes da Fase 0.
+
+| Seção do curso | Fase do plano | No EU PAGUEI |
+|---|---|---|
+| 02 e 03: Fundamentals | antes da Fase 0, e Fase 1 | tipos, `typeof`, operadores |
+| 05: Developer Skills | qualquer momento (cedo) | debugger, como pesquisar erros |
+| 08: How JavaScript Works (primitivos x objetos) | Fases 2 e 3 | coerção, referência x valor |
+| 09: Modern Operators (ES6+) | Fase 3 | `...`, desestruturação, `??`, `Set` |
+| 10: Functions | Fases 3 e 7 | arrow functions, closures (`sessao.js`) |
+| 11: Arrays | Fase 3 | `map`, `includes`, `sort` (bug 3) |
+| 12: Numbers, Dates, Timers | Fase 4 | `Date`, `setTimeout` |
+| Seção de OOP / classes | Fase 5 | `class`, campos `#` |
+| Seção de async / Promises | Fase 6 | `async`/`await`, `fetch` |
+| 07: DOM Manipulation | Fase 7 | `login.js`, `painel.js` |
+
+O acompanhamento ("onde parei" e diário) fica no Notion, na página
+"JavaScript com o EU PAGUEI (curso + projeto)".
+
 ## O laboratório (onde você vai experimentar)
 
 O app de verdade precisa de senha e de um token do GitHub. Para estudar, não precisamos disso:
@@ -237,6 +258,4 @@ depois **TypeScript**, para que os bugs das fases 2 e 3 sejam pegos *antes* de r
 
 ## Diário de bordo
 
-Anote aqui o que aprendeu em cada sessão (uma linha já basta):
-
-- 
+O diário fica no Notion, na página "JavaScript com o EU PAGUEI (curso + projeto)".
