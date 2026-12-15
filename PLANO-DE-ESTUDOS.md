@@ -6,6 +6,9 @@ com foco especial em **tipos**: como o JS decide o que é número, texto, objeto
 
 ## Como vamos trabalhar
 
+> **O EU PAGUEI não é só exemplo: você vai melhorar o app de verdade.** Cada fase termina
+> com uma tarefa "🔨 Mão na massa", que você implementa e commita.
+
 1. **Você lê primeiro, eu explico depois.** Em cada fase você abre os arquivos indicados e tenta
    responder às perguntas sozinho. Depois me traz as respostas (ou as dúvidas).
 2. **Bugs são consertados por você, à mão.** Eu dou pistas, não a solução. Se travar, peça a
@@ -241,6 +244,24 @@ Escolha uma melhoria e implemente do começo ao fim, com commit:
 
 Depois disso, o próximo passo natural é ver o mesmo código com **JSDoc** (`// @ts-check`) e
 depois **TypeScript**, para que os bugs das fases 2 e 3 sejam pegos *antes* de rodar.
+
+---
+
+## 🔨 Mão na massa: melhorias reais no app
+
+Cada fase termina com uma melhoria que você implementa no EU PAGUEI. O tutor orienta e
+revisa, mas quem escreve o código é você.
+
+| Fase | Melhoria no app |
+|------|-----------------|
+| 1 | Criar o laboratório (`lab/treino.mjs`) e um arquivo de dados de exemplo (`lab/dados-exemplo.json`) |
+| 2 | Consertar os bugs 1 e 2 |
+| 3 | Consertar o bug 3 e criar a função `adicionarConta(dados, conta)` no domínio |
+| 4 | Criar `resumoDoMes(dados, ano, mes)`: quantas contas pagas, abertas e atrasadas |
+| 5 | Decidir e implementar o comportamento do bug 4 (dia vazio), com mensagem clara ao usuário |
+| 6 | Escrever `validarDados` e usá-la ao carregar o arquivo do GitHub |
+| 7 | Na tela: mostrar o resumo do mês e permitir adicionar uma conta nova |
+| 8 | Testes automáticos com `node --test` e um modo demonstração sem senha |
 
 ---
 
