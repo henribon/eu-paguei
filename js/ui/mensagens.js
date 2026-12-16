@@ -8,7 +8,7 @@ export function mensagemDeErro(erro) {
   return 'Algo deu errado. Tente de novo.';
 }
 
-const plural = (quantidade, palavra) => `${quantidade} ${palavra}${quantidade === 1 ? '' : 's'}`;
+const plural = (quantidade, palavra) => `${quantidade} ${palavra}${Number(quantidade) === 1 ? '' : 's'}`;
 
 export function descreverSituacao({ tipo, dias }) {
   if (tipo === 'paga') return 'Paga';
